@@ -31,7 +31,7 @@ export const id: PortfolioTranslations = {
     visitSite: "Kunjungi situs",
     reachOut: "Hubungi saya kapan saja di:",
     contactIntro:
-      "Ada proyek atau ingin berkolaborasi? Saya senang mendengar dari Anda.",
+      "Pilih WhatsApp atau Email untuk menghubungi saya.",
     footerContact: "Kontak",
     footerConnect: "Terhubung",
     footerEmail: "Email",
@@ -56,7 +56,7 @@ export const id: PortfolioTranslations = {
   aboutIntro: { sectionLabel: "01. Tentang", title: "Tentang Saya" },
   aboutParagraphs: [
     "Saya mengembangkan website sejak 2016. Sebagai Full Stack Web Developer, saya membangun aplikasi web modern dari frontend interaktif, backend, database, hingga deployment produksi.",
-    "Selama bertahun-tahun saya bekerja dengan ekosistem JavaScript (React, Next.js, Vue, Node), aplikasi mobile React Native dan Expo, Python untuk skrip dan API (FastAPI, Django, Flask), framework PHP (Laravel, Livewire, CodeIgniter), serta Docker, MongoDB, PostgreSQL, dan jaringan MikroTik bila proyek membutuhkannya.",
+    "Selama bertahun-tahun saya bekerja dengan ekosistem JavaScript (React, Next.js, Vue, Node, NestJS, Fastify), aplikasi mobile React Native dan Expo, Python untuk skrip dan API (FastAPI, Django, Flask), framework PHP (Laravel, Livewire, CodeIgniter), otomasi alur kerja dengan n8n dan Zapier, serta Docker, MongoDB, PostgreSQL, dan jaringan MikroTik bila proyek membutuhkannya.",
     "Saya nyaman di seluruh lapisan: implementasi UI, REST API, dashboard admin, integrasi, dan memelihara sistem yang dipakai tim setiap hari. Saya peduli pada kode yang rapi, komunikasi jelas, dan hasil yang bertahan di produksi.",
     "Jika Anda mencari seseorang yang menggabungkan eksekusi langsung dengan toolkit luas, saya siap terhubung.",
   ],
@@ -174,6 +174,24 @@ export const id: PortfolioTranslations = {
     title: "Pengalaman Proyek",
   },
   experiences: [
+    {
+      title: "Human Compass — Constantine",
+      date: "2025 – Sekarang",
+      place: "Mobile Developer · Constantine",
+      bullets: [
+        "Membangun aplikasi mobile compass dan navigasi untuk operasional lapangan Constantine.",
+        "Stack: React Native, Expo, Maps, GPS.",
+      ],
+    },
+    {
+      title: "OneClick Garudafood",
+      date: "2025 – Sekarang",
+      place: "Mobile Developer · Garudafood",
+      bullets: [
+        "Membangun aplikasi mobile OneClick untuk operasional dan kebutuhan bisnis harian Garudafood.",
+        "Stack: React Native, Expo, REST API.",
+      ],
+    },
     {
       title: "Jaringan Informasi Bisnis Indonesia (JIBI)",
       date: "2021 – 2022",

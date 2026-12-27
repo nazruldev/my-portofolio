@@ -8,9 +8,12 @@ export const techMarquee = [
   "Expo",
   "Python",
   "FastAPI",
+  "Fastify",
   "Tailwind CSS",
   "Node.js",
   "PostgreSQL",
   "Docker",
+  "n8n",
+  "Zapier",
   "MikroTik",
 ] as const

@@ -1,6 +1,6 @@
 import { Mail } from "lucide-react"
 import { usePortfolio } from "@/i18n"
-import { getContactChannels } from "@/lib/social-channels"
+import { WhatsAppIcon } from "@/components/icons/SocialIcons"
 import { Button } from "@/components/ui/button"
 import {
   Dialog,
@@ -18,7 +18,6 @@ type ContactDialogProps = {
 
 export function ContactDialog({ open, onOpenChange }: ContactDialogProps) {
   const { site, ui } = usePortfolio()
-  const contactChannels = getContactChannels(site.social)
 
   return (
     <Dialog open={open} onOpenChange={onOpenChange}>
@@ -31,42 +30,31 @@ export function ContactDialog({ open, onOpenChange }: ContactDialogProps) {
           <DialogDescription className="text-base">{ui.contactIntro}</DialogDescription>
         </DialogHeader>
 
-        <div className="space-y-4 text-center">
-          <div>
-            <p className="text-sm text-muted-foreground">{ui.reachOut}</p>
-            <a
-              href={`mailto:${site.email}`}
-              className="mt-2 block break-all text-lg font-semibold text-primary hover:underline"
-            >
-              {site.email}
-            </a>
-          </div>
-
-          <div className="flex flex-wrap justify-center gap-2">
-            {contactChannels.map(({ id, href, label, Icon }) => (
-              <Button
-                key={id}
-                variant="outline"
-                size="sm"
-                nativeButton={false}
-                render={
-                  <a href={href} target="_blank" rel="noopener noreferrer" />
-                }
-              >
-                <Icon className="size-4" />
-                {label}
-              </Button>
-            ))}
-          </div>
-        </div>
-
-        <DialogFooter className="flex-row justify-center gap-2 sm:justify-center">
+        <div className="grid gap-3">
           <Button
             nativeButton={false}
+            size="lg"
+            className="w-full"
+            render={
+              <a href={site.social.whatsapp} target="_blank" rel="noopener noreferrer" />
+            }
+          >
+            <WhatsAppIcon className="size-4" />
+            WhatsApp
+          </Button>
+          <Button
+            nativeButton={false}
+            variant="outline"
+            size="lg"
+            className="w-full"
             render={<a href={`mailto:${site.email}`} />}
           >
+            <Mail className="size-4" />
             {ui.sendEmail}
           </Button>
+        </div>
+
+        <DialogFooter className="sm:justify-center">
           <Button variant="outline" onClick={() => onOpenChange(false)}>
             {ui.close}
           </Button>
@@ -75,4 +63,3 @@ export function ContactDialog({ open, onOpenChange }: ContactDialogProps) {
     </Dialog>
   )
 }
-

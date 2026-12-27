@@ -42,7 +42,6 @@ export function buildPageSeo(
         name: site.fullName,
         alternateName: SEO_DEFAULTS.siteName,
         url: canonical,
-        email: `mailto:${site.email}`,
         image: SEO_DEFAULTS.ogImage,
         jobTitle: site.title,
         description: site.tagline,

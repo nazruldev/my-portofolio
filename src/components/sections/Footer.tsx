@@ -25,12 +25,6 @@ export function Footer() {
             <h3 className="text-sm font-semibold text-foreground">{ui.footerContact}</h3>
             <ul className="mt-3 space-y-2 text-sm text-muted-foreground">
               <li>
-                <span className="text-foreground/80">{ui.footerEmail}: </span>
-                <a href={`mailto:${site.email}`} className="text-primary hover:underline">
-                  {site.email}
-                </a>
-              </li>
-              <li>
                 <span className="text-foreground/80">{ui.footerPortfolio}: </span>
                 <a
                   href={site.portfolioUrl}

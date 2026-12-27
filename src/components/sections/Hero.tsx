@@ -30,7 +30,7 @@ export function Hero({ onContact }: HeroProps) {
           "relative py-14 md:py-16 lg:py-20"
         )}
       >
-        <div className="grid gap-8 lg:grid-cols-[minmax(0,1fr)_auto] lg:grid-rows-[auto_auto] lg:items-end lg:gap-x-12 lg:gap-y-0 xl:gap-x-16">
+        <div className="grid gap-8 lg:grid-cols-[minmax(0,1fr)_minmax(0,420px)] lg:grid-rows-[auto_auto] lg:items-end lg:gap-x-12 lg:gap-y-0 xl:gap-x-16">
           <div className="order-2 min-w-0 lg:order-1 lg:row-start-1">
             <p className="font-mono text-xs font-medium tracking-[0.2em] text-primary uppercase">
               {site.name}
@@ -76,18 +76,9 @@ export function Hero({ onContact }: HeroProps) {
                 {ui.resume}
               </Button>
             </div>
-
-            <p className="mt-4 text-sm">
-              <a
-                href={`mailto:${site.email}`}
-                className="text-muted-foreground underline-offset-4 transition-colors hover:text-primary hover:underline"
-              >
-                {site.email}
-              </a>
-            </p>
           </div>
 
-          <div className="order-1 flex justify-center lg:order-2 lg:row-start-1 lg:justify-end lg:self-end">
+          <div className="order-1 flex min-w-0 justify-center lg:order-2 lg:row-start-1 lg:justify-end lg:self-end">
             <HeroProfile
               src={publicAssets.profile}
               alt={`${site.fullName} — ${site.title}, ${site.name}`}

@@ -31,7 +31,7 @@ export const en: PortfolioTranslations = {
     visitSite: "Visit site",
     reachOut: "Reach out anytime at:",
     contactIntro:
-      "Have a project in mind or want to collaborate? I'd love to hear from you.",
+      "Choose WhatsApp or Email to get in touch.",
     footerContact: "Contact",
     footerConnect: "Connect",
     footerEmail: "Email",
@@ -56,7 +56,7 @@ export const en: PortfolioTranslations = {
   aboutIntro: { sectionLabel: "01. About", title: "About Me" },
   aboutParagraphs: [
     "I've been developing websites since 2016. As a Full Stack Web Developer, I build modern web applications from interactive frontends to backends, databases, and production deployment.",
-    "Over the years I've worked with JavaScript ecosystems (React, Next.js, Vue, Node), mobile apps with React Native and Expo, Python for scripting and APIs (FastAPI, Django, Flask), PHP frameworks (Laravel, Livewire, CodeIgniter), and tools such as Docker, MongoDB, PostgreSQL, and MikroTik networking when projects require it.",
+    "Over the years I've worked with JavaScript ecosystems (React, Next.js, Vue, Node, NestJS, Fastify), mobile apps with React Native and Expo, Python for scripting and APIs (FastAPI, Django, Flask), PHP frameworks (Laravel, Livewire, CodeIgniter), workflow automation with n8n and Zapier, and tools such as Docker, MongoDB, PostgreSQL, and MikroTik networking when projects require it.",
     "I'm comfortable across the stack: UI implementation, REST APIs, admin dashboards, integrations, and maintaining systems that teams rely on daily. I care about clean code, clear communication, and shipping work that holds up in production.",
     "If you're looking for someone who combines hands-on delivery with a broad toolkit, I'd be glad to connect.",
   ],
@@ -173,6 +173,24 @@ export const en: PortfolioTranslations = {
     title: "Project Experience",
   },
   experiences: [
+    {
+      title: "Human Compass — Constantine",
+      date: "2025 – Present",
+      place: "Mobile Developer · Constantine",
+      bullets: [
+        "Built a mobile compass and navigation app for Constantine field operations.",
+        "Stack: React Native, Expo, Maps, GPS.",
+      ],
+    },
+    {
+      title: "OneClick Garudafood",
+      date: "2025 – Present",
+      place: "Mobile Developer · Garudafood",
+      bullets: [
+        "Built the OneClick mobile app for Garudafood daily operations and business needs.",
+        "Stack: React Native, Expo, REST API.",
+      ],
+    },
     {
       title: "Jaringan Informasi Bisnis Indonesia (JIBI)",
       date: "2021 – 2022",
